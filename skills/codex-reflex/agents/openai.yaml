@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Reflex · 反射"
+  short_description: "查看并调用已安装的本地反射，分析执行结果和用户提醒"
+  default_prompt: "用 $codex-reflex 查看当前任务适用的本地反射。"

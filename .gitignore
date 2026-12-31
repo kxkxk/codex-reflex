@@ -1,0 +1,20 @@
+/target/
+/dist/
+/out/
+__pycache__/
+*.py[cod]
+.venv/
+*.sqlite*
+*.db*
+.env
+*.jsonl
+*.local.*
+/.reflex/
+# Personal code and generated programs live outside the public engine.
+/plugins/
+/learned/
+/private/
+/_actions.py
+/_events.toml
+*.reflex.json
+*.bundle

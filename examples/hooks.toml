@@ -1,0 +1,20 @@
+# Optional user-level Codex adapter. Merge only the events you want.
+[[hooks.UserPromptSubmit]]
+[[hooks.UserPromptSubmit.hooks]]
+type = "command"
+command = '"$HOME/.local/bin/reflex" hook'
+timeout = 3
+
+[[hooks.PreToolUse]]
+matcher = "^Bash$"
+[[hooks.PreToolUse.hooks]]
+type = "command"
+command = '"$HOME/.local/bin/reflex" hook'
+timeout = 3
+
+[[hooks.PostToolUse]]
+matcher = "^Bash$"
+[[hooks.PostToolUse.hooks]]
+type = "command"
+command = '"$HOME/.local/bin/reflex" hook'
+timeout = 3
